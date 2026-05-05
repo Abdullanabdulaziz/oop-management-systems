@@ -1,0 +1,36 @@
+# Java compiled files
+*.class
+
+# Java IDE files
+*.idea/
+*.iml
+.vscode/
+.settings/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+target/
+build/
+dist/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Documentation build
+docs/_build/
+
+# Backup files
+*.bak
+*.backup
